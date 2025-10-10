@@ -1,6 +1,16 @@
-﻿namespace OnlineExam.Features.Options.Entities
+﻿using OnlineExam.Features.Questions;
+
+
+namespace OnlineExam.Features.Options.Entities
 {
-    public class Option
+    public class Option:BaseEntity
     {
+        public Guid Id { get; set; }
+        public string Text { get; set; } = "";
+        public bool IsCorrect { get; set; }
+
+        public Guid QuestionId { get; set; }
+        public Question Question { get; set; }
+
     }
 }

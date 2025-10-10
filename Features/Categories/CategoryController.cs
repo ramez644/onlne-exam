@@ -3,8 +3,8 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace OnlineExam.Api.Features.Categories;
 
-[Route("api/[controller]")]
-[ApiController]
-public class CategoryController : ControllerBase
-{
-}
+//[Route("api/[controller]")]
+////[ApiController]
+////public class CategoryController : ControllerBase
+////{
+////}

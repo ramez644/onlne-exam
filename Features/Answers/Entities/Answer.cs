@@ -1,6 +1,6 @@
 ﻿namespace OnlineExam.Features.Answers.DTOs
 {
-    public class Answre
+    public class Answre:BaseEntity
     {
     }
 }
